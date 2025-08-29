@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1730307191 source:c:\users\hp\onedrive\masaüstü\ders\fibonaccisayidizisi\main.c
+	<stdio.h>
+	<stdlib.h>
+
